@@ -10,3 +10,8 @@ Consumer Lending Data Analysis using Excel, Python, MySQL and Power BI.
 - [Excel](./05_excel/)
 - [Presentation](./06_presentation/)
 - [Documentation](./07_documentation/)
+
+## Documentation Standard
+
+This project follows my
+[Data Analytics Project Template](https://github.com/uday418raj/data-analytics-project-template).
