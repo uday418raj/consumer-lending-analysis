@@ -1,46 +1,46 @@
-# Dataset Information – Consumer Lending
+# Consumer Lending – Dataset Information
 
 ## 1. Dataset Overview
 
 This project uses course-provided Consumer Lending data for portfolio analysis.
 
-The dataset contains information related to:
+The analytical data model includes:
 
-- Customers
-- Loans
-- State and regional classifications
+- Customer
+- Loan
+- State and Region
 
 ## 2. Dataset Availability
 
 | Attribute | Details |
 |---|---|
 | Dataset Type | Course-provided |
-| Original Data | Not included |
-| Cleaned Data | Not included |
-| Transformed Data | Not included |
+| Original Dataset | Not Published |
+| Cleaned Dataset | Not Published |
+| Transformed Dataset | Not Published |
 | Publication Permission | No |
-| Public Access | Restricted |
+| Public Data Access | Restricted |
 
 ## 3. Data Preparation
 
-Data preparation and transformation activities were performed using the project workflow and supporting tools.
+The project involved data understanding, profiling, cleaning, transformation, and preparation for database analysis.
 
-The project includes supporting analytical documentation and data preparation references where permitted.
+Data preparation outputs and supporting documentation are maintained in the relevant project folders.
 
-## 4. Data Restrictions
+## 4. Power Query Reference
 
-The original course dataset is not published in this repository because publication permission was not granted.
+[View Power Query Transformation Workbook](./power_query_transformation.xlsx)
 
-Cleaned datasets, transformed datasets, and restricted source records are also excluded.
+Note: The supplied workbook is an empty workbook shell and does not contain completed transformation steps.
 
-## 5. Related Resources
+## 5. Data Publication Policy
+
+The original dataset is excluded because of dataset size and publication restrictions.
+
+No original customer or loan records are published in this repository.
+
+## 6. Related Automation Framework
 
 Reusable Python scripts and AI prompts are maintained separately.
 
 [View AI-Assisted Data Analytics Reporting Automation Framework](https://github.com/uday418raj/AI-Assisted-Data-Analytics-Reporting-Automation-Framework)
-
-## 6. Important Note
-
-This repository documents the analytical process and permitted project deliverables.
-
-Access to the original dataset must follow the applicable course and data-sharing restrictions.
