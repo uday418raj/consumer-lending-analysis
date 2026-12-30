@@ -1,0 +1,2221 @@
+{
+  "schema_version": "1.0.0",
+  "project": {
+    "name": "Goldman Sachs Consumer Finance",
+    "domain": "Consumer Finance",
+    "currency": "USD",
+    "language": "English",
+    "audience": "Business / executive leadership (OD-01 default)",
+    "fiscal_year_start_month": 1
+  },
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "unit": "px",
+    "grid_px": 8,
+    "safe_area": {
+      "x": 200,
+      "y": 80,
+      "w": 1680,
+      "h": 952
+    },
+    "fixed_regions": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 80
+      },
+      "navigation": {
+        "x": 0,
+        "y": 80,
+        "w": 200,
+        "h": 952
+      },
+      "filters": {
+        "x": 216,
+        "y": 88,
+        "w": 1680,
+        "h": 72
+      },
+      "footer": {
+        "x": 200,
+        "y": 1032,
+        "w": 1720,
+        "h": 48
+      }
+    }
+  },
+  "design_system": {
+    "direction": {
+      "name": "Credit Portfolio Control Room",
+      "mood": "Calm, analytical, precise and executive; high trust without looking like a generic bank template.",
+      "signature_visual": "A deep-navy portfolio spine with teal risk signals and amber exception markers; risk is explained through denominators, cohort context and exposure rather than alarm-heavy red dashboards.",
+      "rationale": "The approved questions focus on portfolio quality, underwriting segments, pricing, origination and collections. Executive leadership needs fast orientation, transparent definitions and drillable evidence."
+    },
+    "colors": {
+      "background": "#F3F6FA",
+      "surface": "#FFFFFF",
+      "surface_alt": "#EAF0F6",
+      "text_primary": "#152536",
+      "text_secondary": "#526579",
+      "primary": "#173B5E",
+      "primary_light": "#DCE8F2",
+      "accent": "#00A6A6",
+      "accent_secondary": "#E39B3B",
+      "categorical": [
+        "#173B5E",
+        "#00A6A6",
+        "#E39B3B",
+        "#7B6BA8",
+        "#4F8A72",
+        "#C46B5C",
+        "#6B8EBC",
+        "#9A7B58"
+      ],
+      "sequential": [
+        "#EFF5F9",
+        "#C9DCE9",
+        "#8FB6CE",
+        "#4F82A4",
+        "#173B5E"
+      ],
+      "diverging": [
+        "#A84A45",
+        "#D78D82",
+        "#F5F3EF",
+        "#82B6AD",
+        "#26766F"
+      ],
+      "good": "#26766F",
+      "warn": "#85530C",
+      "bad": "#A83F3A",
+      "border": "#D5DEE7",
+      "gridline": "#E3E9EF",
+      "white": "#FFFFFF"
+    },
+    "typography": {
+      "family_primary": "Segoe UI",
+      "family_secondary": "Arial",
+      "scale_px": {
+        "page_title": 30,
+        "section_heading": 20,
+        "kpi_value": 32,
+        "kpi_label": 14,
+        "visual_title": 17,
+        "body": 14,
+        "axis": 13,
+        "data_label": 13,
+        "footnote": 11
+      },
+      "body_min_px": 14
+    },
+    "spacing": {
+      "base_px": 8,
+      "page_padding_px": 24,
+      "gutter_px": 24,
+      "card_gap_px": 16,
+      "section_gap_px": 24,
+      "visual_padding_px": 16
+    },
+    "card_style": {
+      "radius_px": 12,
+      "border_px": 1,
+      "border_color": "#D5DEE7",
+      "shadow": "subtle",
+      "surface": "#FFFFFF",
+      "padding_px": 20
+    },
+    "chart_defaults": {
+      "background": "#FFFFFF",
+      "title_alignment": "left",
+      "legend_position": "top",
+      "gridlines": "horizontal only; light neutral",
+      "axis_label_color": "#526579",
+      "data_label_position": "outside where legible; otherwise tooltip",
+      "border": "none",
+      "visual_header": "off except tooltip/export where required",
+      "small_multiples": "avoid unless explicitly useful",
+      "cross_highlight": "on for additive categorical comparisons; filter for segment selection"
+    },
+    "number_formats": {
+      "currency": "$#,##0;($#,##0);-",
+      "currency_decimal": "$#,##0.00",
+      "count": "#,##0",
+      "percentage": "0.0%;(0.0%);-",
+      "stored_interest_rate": "0.0000 (neutral numeric; do not apply %)",
+      "pti": "0.0%",
+      "year": "0"
+    },
+    "conditional_formats": [
+      {
+        "field": "Headline Bad Loan Rate %",
+        "rule": "Diverging scale against the current filtered distribution only; no external benchmark.",
+        "low": "#82B6AD",
+        "mid": "#F5F3EF",
+        "high": "#A84A45"
+      },
+      {
+        "field": "Delinquent Funded Exposure USD",
+        "rule": "Amber for delinquent exposure; red only for Late (31-120 days).",
+        "low": "#F3E6C8",
+        "high": "#A83F3A"
+      },
+      {
+        "field": "Repayment Rate %",
+        "rule": "Teal for higher values and muted amber for lower values; no target line supplied.",
+        "low": "#E39B3B",
+        "high": "#26766F"
+      }
+    ]
+  },
+  "navigation": {
+    "style": "Persistent left rail with compact numbered section labels",
+    "position": {
+      "x": 0,
+      "y": 80,
+      "w": 200,
+      "h": 952
+    },
+    "active_state": {
+      "background": "#DCE8F2",
+      "text": "#173B5E",
+      "indicator": "#00A6A6"
+    },
+    "items": [
+      {
+        "label": "Portfolio Overview",
+        "page": "PG-01"
+      },
+      {
+        "label": "Credit Risk & Geography",
+        "page": "PG-02"
+      },
+      {
+        "label": "Origination & Purpose",
+        "page": "PG-03"
+      },
+      {
+        "label": "Borrower Affordability & Pricing",
+        "page": "PG-04"
+      },
+      {
+        "label": "Collections & Vintage",
+        "page": "PG-05"
+      }
+    ],
+    "reset_button": {
+      "label": "Reset filters",
+      "bookmark": "BM-Reset-Filters",
+      "position": {
+        "x": 1584,
+        "y": 104,
+        "w": 280,
+        "h": 48
+      }
+    }
+  },
+  "global_filters": [
+    {
+      "id": "FLT-01",
+      "field": "Date[Year]",
+      "control": "Dropdown (multi-select)",
+      "default": "All years",
+      "position": {
+        "x": 232,
+        "y": 104,
+        "w": 320,
+        "h": 48
+      },
+      "sync_group": "GLOBAL_DATE",
+      "pages": [
+        "PG-01",
+        "PG-02",
+        "PG-03",
+        "PG-04",
+        "PG-05"
+      ],
+      "status": "Assumption",
+      "note": "All years default because optional 02_eda_profile.xlsx was not supplied; verify actual year coverage after refresh."
+    },
+    {
+      "id": "FLT-02",
+      "field": "loan[region]",
+      "control": "Dropdown (multi-select)",
+      "default": "All regions",
+      "position": {
+        "x": 576,
+        "y": 104,
+        "w": 320,
+        "h": 48
+      },
+      "sync_group": "GLOBAL_REGION",
+      "pages": [
+        "PG-01",
+        "PG-02",
+        "PG-03",
+        "PG-04",
+        "PG-05"
+      ],
+      "status": "Ready",
+      "note": "Uses approved loan.region; do not substitute state_region[region]."
+    },
+    {
+      "id": "FLT-03",
+      "field": "loan[grade]",
+      "control": "Dropdown (multi-select)",
+      "default": "All grades",
+      "position": {
+        "x": 920,
+        "y": 104,
+        "w": 320,
+        "h": 48
+      },
+      "sync_group": "GLOBAL_GRADE",
+      "pages": [
+        "PG-01",
+        "PG-02",
+        "PG-03",
+        "PG-04",
+        "PG-05"
+      ],
+      "status": "Ready",
+      "note": "Grade is a loan fact attribute and filters visuals directly."
+    }
+  ],
+  "measure_catalog": [
+    {
+      "measure_id": "M-001",
+      "measure_name": "Loan Count",
+      "kpi_id": "KPI-001",
+      "format": "#,##0",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-004",
+      "measure_name": "Prime Loan Share %",
+      "kpi_id": "KPI-001",
+      "format": "0.0%",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-005",
+      "measure_name": "Subprime Loan Share %",
+      "kpi_id": "KPI-001",
+      "format": "0.0%",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-010",
+      "measure_name": "Headline Bad Loan Rate %",
+      "kpi_id": "KPI-002",
+      "format": "0.0%",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-011",
+      "measure_name": "High Risk Loan Count",
+      "kpi_id": "KPI-003",
+      "format": "#,##0",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-012",
+      "measure_name": "High Risk Funded Amount USD",
+      "kpi_id": "KPI-003",
+      "format": "$#,##0",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-013",
+      "measure_name": "High Risk Bad Loan Rate %",
+      "kpi_id": "KPI-003",
+      "format": "0.0%",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-014",
+      "measure_name": "Other Risk Bad Loan Rate %",
+      "kpi_id": "KPI-003",
+      "format": "0.0%",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-015",
+      "measure_name": "Average Loan Amount USD",
+      "kpi_id": "KPI-004",
+      "format": "$#,##0",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-016",
+      "measure_name": "Average Interest Rate – Stored Units",
+      "kpi_id": "KPI-004",
+      "format": "0.0000 (stored units)",
+      "status": "Assumption"
+    },
+    {
+      "measure_id": "M-017",
+      "measure_name": "Funded Amount USD",
+      "kpi_id": "KPI-005",
+      "format": "$#,##0",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-018",
+      "measure_name": "Loan Count YoY Growth %",
+      "kpi_id": "KPI-005",
+      "format": "0.0%",
+      "status": "Assumption"
+    },
+    {
+      "measure_id": "M-022",
+      "measure_name": "Purpose Funded Amount Growth 2015–2019 %",
+      "kpi_id": "KPI-005",
+      "format": "0.0%",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-023",
+      "measure_name": "Repayment Rate %",
+      "kpi_id": "KPI-006",
+      "format": "0.0%",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-024",
+      "measure_name": "Gross Principal Lost USD",
+      "kpi_id": "KPI-008",
+      "format": "$#,##0",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-025",
+      "measure_name": "Share of Total Gross Principal Lost %",
+      "kpi_id": "KPI-008",
+      "format": "0.0%",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-026",
+      "measure_name": "Average PTI Ratio",
+      "kpi_id": "KPI-009",
+      "format": "0.0%",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-027",
+      "measure_name": "Delinquent Loan Count",
+      "kpi_id": "KPI-010",
+      "format": "#,##0",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-028",
+      "measure_name": "Delinquent Funded Exposure USD",
+      "kpi_id": "KPI-010",
+      "format": "$#,##0",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-029",
+      "measure_name": "Delinquent Priority Rank",
+      "kpi_id": "KPI-010",
+      "format": "#,##0",
+      "status": "Assumption"
+    },
+    {
+      "measure_id": "M-030",
+      "measure_name": "Average Interest Rate by Quartile – Stored Units",
+      "kpi_id": "KPI-011",
+      "format": "0.0000 (stored units)",
+      "status": "Assumption"
+    },
+    {
+      "measure_id": "M-031",
+      "measure_name": "Average Scheduled Interest USD",
+      "kpi_id": "KPI-012",
+      "format": "$#,##0",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-032",
+      "measure_name": "Vintage Bad Loan Rate %",
+      "kpi_id": "KPI-013",
+      "format": "0.0%",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-034",
+      "measure_name": "State Bad Loan Rate %",
+      "kpi_id": "KPI-004",
+      "format": "0.0%",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-036",
+      "measure_name": "State Bad Loan Rate Rank",
+      "kpi_id": "KPI-004",
+      "format": "#,##0",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-037",
+      "measure_name": "Average Interest Rate by Grade/Purpose/Region – Stored Units",
+      "kpi_id": "KPI-007",
+      "format": "0.0000 (stored units)",
+      "status": "Assumption"
+    },
+    {
+      "measure_id": "M-038",
+      "measure_name": "Grade Bad Loan Rate %",
+      "kpi_id": "KPI-007",
+      "format": "0.0%",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-039",
+      "measure_name": "Segment Loan Count",
+      "kpi_id": "KPI-006",
+      "format": "#,##0",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-040",
+      "measure_name": "Segment Average Loan Amount USD",
+      "kpi_id": "KPI-006",
+      "format": "$#,##0",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-041",
+      "measure_name": "Segment Bad Loan Rate %",
+      "kpi_id": "KPI-006",
+      "format": "0.0%",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-050",
+      "measure_name": "Income Band Bad Loan Rate %",
+      "kpi_id": "KPI-009",
+      "format": "0.0%",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-051",
+      "measure_name": "Delinquent Average PTI Ratio",
+      "kpi_id": "KPI-010",
+      "format": "0.0%",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-052",
+      "measure_name": "Quartile Funded Amount USD",
+      "kpi_id": "KPI-011",
+      "format": "$#,##0",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-053",
+      "measure_name": "Quartile Bad Loan Rate %",
+      "kpi_id": "KPI-011",
+      "format": "0.0%",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-054",
+      "measure_name": "Quartile Minimum Loan Amount USD",
+      "kpi_id": "KPI-011",
+      "format": "$#,##0",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-055",
+      "measure_name": "Quartile Maximum Loan Amount USD",
+      "kpi_id": "KPI-011",
+      "format": "$#,##0",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-056",
+      "measure_name": "Term Repayment Rate %",
+      "kpi_id": "KPI-012",
+      "format": "0.0%",
+      "status": "Ready"
+    },
+    {
+      "measure_id": "M-057",
+      "measure_name": "Term Bad Loan Rate %",
+      "kpi_id": "KPI-012",
+      "format": "0.0%",
+      "status": "Ready"
+    }
+  ],
+  "pages": [
+    {
+      "id": "PG-01",
+      "title": "Portfolio Overview",
+      "decision_question": "Is portfolio scale and observed credit quality moving in the right direction?",
+      "layout": "KPI strip + regional/status analysis + full-width trend",
+      "reading_order": [
+        "CMP-PG-01-01",
+        "CMP-PG-01-02",
+        "CMP-PG-01-03",
+        "CMP-PG-01-04",
+        "CMP-PG-01-05",
+        "CMP-PG-01-06",
+        "CMP-PG-01-07"
+      ],
+      "header": {
+        "title": "Portfolio Overview",
+        "decision_question": "Is portfolio scale and observed credit quality moving in the right direction?",
+        "region": "fixed header"
+      },
+      "footer": {
+        "data_as_of": "Not supplied in source files",
+        "caveat": "Definitions, unit and cohort maturity caveats apply; see Warnings."
+      },
+      "page_filters": [
+        "FLT-01",
+        "FLT-02",
+        "FLT-03"
+      ],
+      "visuals": [
+        {
+          "id": "CMP-PG-01-01",
+          "type": "card",
+          "level": 1,
+          "title": "Loans originated",
+          "subtitle": "Portfolio count | current filters",
+          "bounds": {
+            "x": 224,
+            "y": 184,
+            "w": 392,
+            "h": 128
+          },
+          "fields": {
+            "values": [
+              "measure:M-001"
+            ]
+          },
+          "m_ids": [
+            "M-001"
+          ],
+          "bq_ids": [
+            "BQ-002"
+          ],
+          "sort": "Current filter context",
+          "format": "#,##0",
+          "style_tokens": "kpi_navy",
+          "data_labels": "On when legible",
+          "interactions": {
+            "cross_filter": "none",
+            "drill_path": [],
+            "drill_through_to": null
+          },
+          "conditional_format": "None",
+          "alt_text": "Total number of loans in the current filter context.",
+          "status": "Ready",
+          "gate_note": "",
+          "why": "Immediate portfolio scale anchor.",
+          "tooltip_fields": []
+        },
+        {
+          "id": "CMP-PG-01-02",
+          "type": "card",
+          "level": 1,
+          "title": "Funded portfolio",
+          "subtitle": "USD | current filters",
+          "bounds": {
+            "x": 640,
+            "y": 184,
+            "w": 392,
+            "h": 128
+          },
+          "fields": {
+            "values": [
+              "measure:M-017"
+            ]
+          },
+          "m_ids": [
+            "M-017"
+          ],
+          "bq_ids": [
+            "BQ-005"
+          ],
+          "sort": "Current filter context",
+          "format": "$#,##0",
+          "style_tokens": "kpi_teal",
+          "data_labels": "On when legible",
+          "interactions": {
+            "cross_filter": "none",
+            "drill_path": [],
+            "drill_through_to": null
+          },
+          "conditional_format": "None",
+          "alt_text": "Total funded amount in US dollars for the current filter context.",
+          "status": "Ready",
+          "gate_note": "",
+          "why": "Shows funded exposure scale, not revenue.",
+          "tooltip_fields": []
+        },
+        {
+          "id": "CMP-PG-01-03",
+          "type": "card",
+          "level": 1,
+          "title": "Headline bad-loan rate",
+          "subtitle": "Bad loans / resolved loans",
+          "bounds": {
+            "x": 1056,
+            "y": 184,
+            "w": 392,
+            "h": 128
+          },
+          "fields": {
+            "values": [
+              "measure:M-010"
+            ]
+          },
+          "m_ids": [
+            "M-010"
+          ],
+          "bq_ids": [
+            "BQ-002"
+          ],
+          "sort": "Current filter context",
+          "format": "0.0%",
+          "style_tokens": "kpi_risk",
+          "data_labels": "On when legible",
+          "interactions": {
+            "cross_filter": "none",
+            "drill_path": [],
+            "drill_through_to": null
+          },
+          "conditional_format": "Diverging scale; no external benchmark.",
+          "alt_text": "Resolved-loan bad rate; bad means Charged Off or Default.",
+          "status": "Ready",
+          "gate_note": "",
+          "why": "Uses the approved resolved-loan denominator.",
+          "tooltip_fields": []
+        },
+        {
+          "id": "CMP-PG-01-04",
+          "type": "card",
+          "level": 1,
+          "title": "Repayment rate",
+          "subtitle": "Fully Paid / resolved loans",
+          "bounds": {
+            "x": 1472,
+            "y": 184,
+            "w": 392,
+            "h": 128
+          },
+          "fields": {
+            "values": [
+              "measure:M-023"
+            ]
+          },
+          "m_ids": [
+            "M-023"
+          ],
+          "bq_ids": [
+            "BQ-006"
+          ],
+          "sort": "Current filter context",
+          "format": "0.0%",
+          "style_tokens": "kpi_good",
+          "data_labels": "On when legible",
+          "interactions": {
+            "cross_filter": "none",
+            "drill_path": [],
+            "drill_through_to": null
+          },
+          "conditional_format": "None",
+          "alt_text": "Share of resolved loans with Fully Paid status.",
+          "status": "Ready",
+          "gate_note": "",
+          "why": "Balances risk with approved repayment measure.",
+          "tooltip_fields": []
+        },
+        {
+          "id": "CMP-PG-01-05",
+          "type": "donutChart",
+          "level": 2,
+          "title": "Portfolio status mix",
+          "subtitle": "Share of loans by current status | loan count",
+          "bounds": {
+            "x": 224,
+            "y": 336,
+            "w": 520,
+            "h": 304
+          },
+          "fields": {
+            "axis": "loan[loan_status]",
+            "values": [
+              "measure:M-001"
+            ]
+          },
+          "m_ids": [
+            "M-001"
+          ],
+          "bq_ids": [
+            "BQ-002"
+          ],
+          "sort": "Loan Count descending",
+          "format": "#,##0",
+          "style_tokens": "donut_status",
+          "data_labels": "On when legible",
+          "interactions": {
+            "cross_filter": "filter",
+            "drill_path": [],
+            "drill_through_to": null
+          },
+          "conditional_format": "None",
+          "alt_text": "Donut showing loan counts across loan_status categories.",
+          "status": "Ready",
+          "gate_note": "",
+          "why": "Mutually exclusive status categories use additive loan counts, not ratios.",
+          "tooltip_fields": [
+            "loan[loan_status]",
+            "measure:M-001"
+          ]
+        },
+        {
+          "id": "CMP-PG-01-06",
+          "type": "clusteredBarChart",
+          "level": 2,
+          "title": "Regional credit mix",
+          "subtitle": "Prime A–B and sub-prime E–G shares | % of regional loans",
+          "bounds": {
+            "x": 768,
+            "y": 336,
+            "w": 1096,
+            "h": 304
+          },
+          "fields": {
+            "axis": "loan[region]",
+            "values": [
+              "measure:M-004",
+              "measure:M-005"
+            ]
+          },
+          "m_ids": [
+            "M-004",
+            "M-005"
+          ],
+          "bq_ids": [
+            "BQ-001"
+          ],
+          "sort": "Prime Loan Share % descending",
+          "format": "0.0%",
+          "style_tokens": "region_mix",
+          "data_labels": "On when legible",
+          "interactions": {
+            "cross_filter": "filter",
+            "drill_path": [],
+            "drill_through_to": null
+          },
+          "conditional_format": "None",
+          "alt_text": "Grouped horizontal bars comparing prime and sub-prime shares for each loan.region.",
+          "status": "Assumption",
+          "gate_note": "If region has six or fewer short labels, switch to clusteredColumnChart; exact distinct count unavailable without 02.",
+          "why": "Horizontal bars support ranking when labels are long or there are 7+ regions.",
+          "tooltip_fields": [
+            "loan[region]",
+            "measure:M-004",
+            "measure:M-005"
+          ]
+        },
+        {
+          "id": "CMP-PG-01-07",
+          "type": "lineChart",
+          "level": 2,
+          "title": "Funded amount over time",
+          "subtitle": "Annual funded amount | USD | calendar year from issue_date",
+          "bounds": {
+            "x": 224,
+            "y": 664,
+            "w": 1640,
+            "h": 320
+          },
+          "fields": {
+            "axis": "Date[Year]",
+            "values": [
+              "measure:M-017"
+            ]
+          },
+          "m_ids": [
+            "M-017"
+          ],
+          "bq_ids": [
+            "BQ-005"
+          ],
+          "sort": "Date[Year] ascending",
+          "format": "$#,##0",
+          "style_tokens": "time_series",
+          "data_labels": "Last point only",
+          "interactions": {
+            "cross_filter": "filter",
+            "drill_path": [],
+            "drill_through_to": null
+          },
+          "conditional_format": "None",
+          "alt_text": "Line chart of annual funded amount by calendar year.",
+          "status": "Assumption",
+          "gate_note": "Use lineChart only for 6+ annual periods; for 2–5 periods switch to clusteredColumnChart. Exact range unavailable.",
+          "why": "A line is appropriate for a continuous trend with six or more annual periods.",
+          "tooltip_fields": [
+            "Date[Year]",
+            "measure:M-017"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PG-02",
+      "title": "Credit Risk & Geography",
+      "decision_question": "Where is observed credit risk concentrated, and how does the high-risk segment compare?",
+      "layout": "Risk KPI strip + two analytical rows",
+      "reading_order": [
+        "CMP-PG-02-01",
+        "CMP-PG-02-02",
+        "CMP-PG-02-03",
+        "CMP-PG-02-04",
+        "CMP-PG-02-05",
+        "CMP-PG-02-06",
+        "CMP-PG-02-07",
+        "CMP-PG-02-08"
+      ],
+      "header": {
+        "title": "Credit Risk & Geography",
+        "decision_question": "Where is observed credit risk concentrated, and how does the high-risk segment compare?",
+        "region": "fixed header"
+      },
+      "footer": {
+        "data_as_of": "Not supplied in source files",
+        "caveat": "Definitions, unit and cohort maturity caveats apply; see Warnings."
+      },
+      "page_filters": [
+        "FLT-01",
+        "FLT-02",
+        "FLT-03"
+      ],
+      "visuals": [
+        {
+          "id": "CMP-PG-02-01",
+          "type": "card",
+          "level": 1,
+          "title": "High-risk loans",
+          "subtitle": "Approved binary risk definition",
+          "bounds": {
+            "x": 224,
+            "y": 184,
+            "w": 392,
+            "h": 128
+          },
+          "fields": {
+            "values": [
+              "measure:M-011"
+            ]
+          },
+          "m_ids": [
+            "M-011"
+          ],
+          "bq_ids": [
+            "BQ-003"
+          ],
+          "sort": "Current filter context",
+          "format": "#,##0",
+          "style_tokens": "kpi_navy",
+          "data_labels": "On when legible",
+          "interactions": {
+            "cross_filter": "none",
+            "drill_path": [],
+            "drill_through_to": null
+          },
+          "conditional_format": "None",
+          "alt_text": "Count of loans meeting the approved binary High-risk definition.",
+          "status": "Ready",
+          "gate_note": "",
+          "why": "Shows the size or observed outcome of the approved binary risk segment.",
+          "tooltip_fields": []
+        },
+        {
+          "id": "CMP-PG-02-02",
+          "type": "card",
+          "level": 1,
+          "title": "High-risk funded amount",
+          "subtitle": "Approved binary risk definition",
+          "bounds": {
+            "x": 640,
+            "y": 184,
+            "w": 392,
+            "h": 128
+          },
+          "fields": {
+            "values": [
+              "measure:M-012"
+            ]
+          },
+          "m_ids": [
+            "M-012"
+          ],
+          "bq_ids": [
+            "BQ-003"
+          ],
+          "sort": "Current filter context",
+          "format": "$#,##0",
+          "style_tokens": "kpi_navy",
+          "data_labels": "On when legible",
+          "interactions": {
+            "cross_filter": "none",
+            "drill_path": [],
+            "drill_through_to": null
+          },
+          "conditional_format": "None",
+          "alt_text": "Funded amount of loans meeting the approved binary High-risk definition.",
+          "status": "Ready",
+          "gate_note": "",
+          "why": "Shows the size or observed outcome of the approved binary risk segment.",
+          "tooltip_fields": []
+        },
+        {
+          "id": "CMP-PG-02-03",
+          "type": "card",
+          "level": 1,
+          "title": "High-risk bad-loan rate",
+          "subtitle": "Approved binary risk definition",
+          "bounds": {
+            "x": 1056,
+            "y": 184,
+            "w": 392,
+            "h": 128
+          },
+          "fields": {
+            "values": [
+              "measure:M-013"
+            ]
+          },
+          "m_ids": [
+            "M-013"
+          ],
+          "bq_ids": [
+            "BQ-003"
+          ],
+          "sort": "Current filter context",
+          "format": "0.0%",
+          "style_tokens": "kpi_risk",
+          "data_labels": "On when legible",
+          "interactions": {
+            "cross_filter": "none",
+            "drill_path": [],
+            "drill_through_to": null
+          },
+          "conditional_format": "None",
+          "alt_text": "Resolved-loan bad rate among High-risk loans.",
+          "status": "Ready",
+          "gate_note": "",
+          "why": "Shows the size or observed outcome of the approved binary risk segment.",
+          "tooltip_fields": []
+        },
+        {
+          "id": "CMP-PG-02-04",
+          "type": "card",
+          "level": 1,
+          "title": "Other-group bad-loan rate",
+          "subtitle": "Approved binary risk definition",
+          "bounds": {
+            "x": 1472,
+            "y": 184,
+            "w": 392,
+            "h": 128
+          },
+          "fields": {
+            "values": [
+              "measure:M-014"
+            ]
+          },
+          "m_ids": [
+            "M-014"
+          ],
+          "bq_ids": [
+            "BQ-003"
+          ],
+          "sort": "Current filter context",
+          "format": "0.0%",
+          "style_tokens": "kpi_risk",
+          "data_labels": "On when legible",
+          "interactions": {
+            "cross_filter": "none",
+            "drill_path": [],
+            "drill_through_to": null
+          },
+          "conditional_format": "None",
+          "alt_text": "Resolved-loan bad rate among loans outside the High-risk definition.",
+          "status": "Ready",
+          "gate_note": "",
+          "why": "Shows the size or observed outcome of the approved binary risk segment.",
+          "tooltip_fields": []
+        },
+        {
+          "id": "CMP-PG-02-05",
+          "type": "hundredPercentStackedColumnChart",
+          "level": 2,
+          "title": "Status composition by grade",
+          "subtitle": "Share of loan count within each grade | %",
+          "bounds": {
+            "x": 224,
+            "y": 336,
+            "w": 800,
+            "h": 304
+          },
+          "fields": {
+            "axis": "loan[grade]",
+            "legend": "loan[loan_status]",
+            "values": [
+              "measure:M-001"
+            ]
+          },
+          "m_ids": [
+            "M-001"
+          ],
+          "bq_ids": [
+            "BQ-002",
+            "BQ-007"
+          ],
+          "sort": "Grade ascending",
+          "format": "0%",
+          "style_tokens": "grade_status_mix",
+          "data_labels": "On when legible",
+          "interactions": {
+            "cross_filter": "filter",
+            "drill_path": [],
+            "drill_through_to": null
+          },
+          "conditional_format": "None",
+          "alt_text": "100% stacked columns showing loan status composition within each grade.",
+          "status": "Ready",
+          "gate_note": "",
+          "why": "Shows status mix inside ordered grade categories using additive loan count.",
+          "tooltip_fields": [
+            "loan[grade]",
+            "loan[loan_status]",
+            "measure:M-001"
+          ]
+        },
+        {
+          "id": "CMP-PG-02-06",
+          "type": "clusteredColumnChart",
+          "level": 2,
+          "title": "Bad-loan rate by grade",
+          "subtitle": "Resolved-loan bad rate | %",
+          "bounds": {
+            "x": 1048,
+            "y": 336,
+            "w": 816,
+            "h": 304
+          },
+          "fields": {
+            "axis": "loan[grade]",
+            "values": [
+              "measure:M-038"
+            ]
+          },
+          "m_ids": [
+            "M-038"
+          ],
+          "bq_ids": [
+            "BQ-007"
+          ],
+          "sort": "Grade ascending",
+          "format": "0.0%",
+          "style_tokens": "grade_risk",
+          "data_labels": "On when legible",
+          "interactions": {
+            "cross_filter": "filter",
+            "drill_path": [],
+            "drill_through_to": null
+          },
+          "conditional_format": "None",
+          "alt_text": "Columns comparing headline bad-loan rate across credit grades.",
+          "status": "Ready",
+          "gate_note": "",
+          "why": "Grades are an ordered, short category set; columns make risk differences easy to scan.",
+          "tooltip_fields": [
+            "loan[grade]",
+            "measure:M-038"
+          ]
+        },
+        {
+          "id": "CMP-PG-02-07",
+          "type": "clusteredBarChart",
+          "level": 2,
+          "title": "State risk profile (500+ loans)",
+          "subtitle": "Resolved-loan bad rate | all eligible states",
+          "bounds": {
+            "x": 224,
+            "y": 664,
+            "w": 800,
+            "h": 320
+          },
+          "fields": {
+            "axis": "loan[state]",
+            "values": [
+              "measure:M-034"
+            ]
+          },
+          "m_ids": [
+            "M-034",
+            "M-036"
+          ],
+          "bq_ids": [
+            "BQ-004"
+          ],
+          "sort": "Headline Bad Loan Rate % ascending/descending",
+          "format": "0.0%",
+          "style_tokens": "state_risk",
+          "data_labels": "On when legible",
+          "interactions": {
+            "cross_filter": "filter",
+            "drill_path": [],
+            "drill_through_to": null
+          },
+          "conditional_format": "None",
+          "alt_text": "Horizontal bars ranking eligible states by resolved-loan bad rate; eligibility threshold is 500 loans.",
+          "status": "Assumption",
+          "gate_note": "Apply visual filter Loan Count >= 500; show all eligible states sorted by rate so both lowest and highest tails are visible. No exact top/bottom five selector is defined in 10.",
+          "why": "Horizontal bars compare all eligible states; both tails are visible without inventing state ranks.",
+          "tooltip_fields": [
+            "loan[state]",
+            "measure:M-034",
+            "measure:M-036"
+          ]
+        },
+        {
+          "id": "CMP-PG-02-08",
+          "type": "scatterChart",
+          "level": 2,
+          "title": "Grade pricing vs observed risk",
+          "subtitle": "Average interest rate (stored units) vs bad-loan rate",
+          "bounds": {
+            "x": 1048,
+            "y": 664,
+            "w": 816,
+            "h": 320
+          },
+          "fields": {
+            "axis": "loan[grade]",
+            "values": [
+              "measure:M-016",
+              "measure:M-038"
+            ]
+          },
+          "m_ids": [
+            "M-016",
+            "M-038"
+          ],
+          "bq_ids": [
+            "BQ-007"
+          ],
+          "sort": "Grade ascending",
+          "format": "X: 0.0000 stored units; Y: 0.0%",
+          "style_tokens": "pricing_scatter",
+          "data_labels": "On when legible",
+          "interactions": {
+            "cross_filter": "filter",
+            "drill_path": [],
+            "drill_through_to": null
+          },
+          "conditional_format": "None",
+          "alt_text": "Scatter relating average stored interest-rate value and bad-loan rate by grade.",
+          "status": "Assumption",
+          "gate_note": "Interest-rate unit is unresolved (OD-04); retain neutral numeric format and label stored units.",
+          "why": "Scatter compares two numeric measures without a dual axis.",
+          "tooltip_fields": [
+            "loan[grade]",
+            "measure:M-016",
+            "measure:M-038"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PG-03",
+      "title": "Origination & Purpose",
+      "decision_question": "How are originations changing, and which purposes contribute most to growth and gross principal loss?",
+      "layout": "Asymmetric trend row + paired purpose rankings",
+      "reading_order": [
+        "CMP-PG-03-01",
+        "CMP-PG-03-02",
+        "CMP-PG-03-03",
+        "CMP-PG-03-04"
+      ],
+      "header": {
+        "title": "Origination & Purpose",
+        "decision_question": "How are originations changing, and which purposes contribute most to growth and gross principal loss?",
+        "region": "fixed header"
+      },
+      "footer": {
+        "data_as_of": "Not supplied in source files",
+        "caveat": "Definitions, unit and cohort maturity caveats apply; see Warnings."
+      },
+      "page_filters": [
+        "FLT-01",
+        "FLT-02",
+        "FLT-03"
+      ],
+      "visuals": [
+        {
+          "id": "CMP-PG-03-01",
+          "type": "lineClusteredColumnComboChart",
+          "level": 2,
+          "title": "Originations and annual growth",
+          "subtitle": "Columns: loan count | line: loan-count YoY growth | calendar year",
+          "bounds": {
+            "x": 224,
+            "y": 184,
+            "w": 1000,
+            "h": 360
+          },
+          "fields": {
+            "axis": "Date[Year]",
+            "values": [
+              "measure:M-001",
+              "measure:M-018"
+            ]
+          },
+          "m_ids": [
+            "M-001",
+            "M-018"
+          ],
+          "bq_ids": [
+            "BQ-005"
+          ],
+          "sort": "Date[Year] ascending",
+          "format": "Columns: #,##0; Line: 0.0%",
+          "style_tokens": "origination_combo",
+          "data_labels": "Column labels only; line tooltip",
+          "interactions": {
+            "cross_filter": "filter",
+            "drill_path": [],
+            "drill_through_to": null
+          },
+          "conditional_format": "None",
+          "alt_text": "Combo chart with annual loan count as columns and loan-count YoY growth as line.",
+          "status": "Assumption",
+          "gate_note": "Requires six or more annual periods; for 2–5 use clusteredColumnChart. SAMEPERIODLASTYEAR may differ from SQL LAG if years are missing.",
+          "why": "Volume and its growth are shown together with separate column and line encodings.",
+          "tooltip_fields": [
+            "Date[Year]",
+            "measure:M-001",
+            "measure:M-018"
+          ]
+        },
+        {
+          "id": "CMP-PG-03-02",
+          "type": "areaChart",
+          "level": 2,
+          "title": "Funded portfolio build-up",
+          "subtitle": "Annual funded amount | USD",
+          "bounds": {
+            "x": 1248,
+            "y": 184,
+            "w": 616,
+            "h": 360
+          },
+          "fields": {
+            "axis": "Date[Year]",
+            "values": [
+              "measure:M-017"
+            ]
+          },
+          "m_ids": [
+            "M-017"
+          ],
+          "bq_ids": [
+            "BQ-005"
+          ],
+          "sort": "Date[Year] ascending",
+          "format": "$#,##0",
+          "style_tokens": "funding_area",
+          "data_labels": "Last point only",
+          "interactions": {
+            "cross_filter": "filter",
+            "drill_path": [],
+            "drill_through_to": null
+          },
+          "conditional_format": "None",
+          "alt_text": "Area chart showing annual funded amount trend.",
+          "status": "Assumption",
+          "gate_note": "Use areaChart only for one volume series across 6+ periods; for 2–5 periods switch to clusteredColumnChart.",
+          "why": "One additive volume measure can use area to emphasize portfolio build-up.",
+          "tooltip_fields": [
+            "Date[Year]",
+            "measure:M-017"
+          ]
+        },
+        {
+          "id": "CMP-PG-03-03",
+          "type": "clusteredBarChart",
+          "level": 2,
+          "title": "Purpose funded-amount growth",
+          "subtitle": "2015 vs 2019 endpoint growth | %",
+          "bounds": {
+            "x": 224,
+            "y": 568,
+            "w": 800,
+            "h": 416
+          },
+          "fields": {
+            "axis": "loan[purpose]",
+            "values": [
+              "measure:M-022"
+            ]
+          },
+          "m_ids": [
+            "M-022"
+          ],
+          "bq_ids": [
+            "BQ-005"
+          ],
+          "sort": "Purpose Funded Amount Growth 2015–2019 % descending",
+          "format": "0.0%",
+          "style_tokens": "purpose_growth",
+          "data_labels": "On when legible",
+          "interactions": {
+            "cross_filter": "filter",
+            "drill_path": [],
+            "drill_through_to": null
+          },
+          "conditional_format": "None",
+          "alt_text": "Horizontal ranking of purposes by funded amount growth from 2015 to 2019.",
+          "status": "Assumption",
+          "gate_note": "Only purposes with both years and positive 2015 funded amount return growth; validate coverage after refresh.",
+          "why": "Horizontal ranking handles long purpose labels and supports endpoint comparison.",
+          "tooltip_fields": [
+            "loan[purpose]",
+            "measure:M-020",
+            "measure:M-021",
+            "measure:M-022"
+          ]
+        },
+        {
+          "id": "CMP-PG-03-04",
+          "type": "clusteredBarChart",
+          "level": 2,
+          "title": "Gross principal lost by purpose",
+          "subtitle": "Funded amount of Charged Off / Default loans | USD",
+          "bounds": {
+            "x": 1048,
+            "y": 568,
+            "w": 816,
+            "h": 416
+          },
+          "fields": {
+            "axis": "loan[purpose]",
+            "values": [
+              "measure:M-024"
+            ]
+          },
+          "m_ids": [
+            "M-024",
+            "M-025"
+          ],
+          "bq_ids": [
+            "BQ-008"
+          ],
+          "sort": "Gross Principal Lost USD descending",
+          "format": "$#,##0",
+          "style_tokens": "principal_loss",
+          "data_labels": "On when legible",
+          "interactions": {
+            "cross_filter": "filter",
+            "drill_path": [],
+            "drill_through_to": null
+          },
+          "conditional_format": "None",
+          "alt_text": "Horizontal bars ranking purposes by gross principal lost, with loss share available in tooltip.",
+          "status": "Ready",
+          "gate_note": "",
+          "why": "Gross principal lost is additive funded amount; share of total loss is provided in tooltip, not used as a part-to-whole chart.",
+          "tooltip_fields": [
+            "loan[purpose]",
+            "measure:M-024",
+            "measure:M-025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PG-04",
+      "title": "Borrower Affordability & Pricing",
+      "decision_question": "How do affordability, pricing and repayment outcomes vary across borrower segments?",
+      "layout": "Three-row analytical grid with charts, tables and matrices",
+      "reading_order": [
+        "CMP-PG-04-01",
+        "CMP-PG-04-02",
+        "CMP-PG-04-03",
+        "CMP-PG-04-04",
+        "CMP-PG-04-05",
+        "CMP-PG-04-06"
+      ],
+      "header": {
+        "title": "Borrower Affordability & Pricing",
+        "decision_question": "How do affordability, pricing and repayment outcomes vary across borrower segments?",
+        "region": "fixed header"
+      },
+      "footer": {
+        "data_as_of": "Not supplied in source files",
+        "caveat": "Definitions, unit and cohort maturity caveats apply; see Warnings."
+      },
+      "page_filters": [
+        "FLT-01",
+        "FLT-02",
+        "FLT-03"
+      ],
+      "visuals": [
+        {
+          "id": "CMP-PG-04-01",
+          "type": "clusteredColumnChart",
+          "level": 2,
+          "title": "Affordability by income band",
+          "subtitle": "Average PTI and resolved-loan bad rate | %",
+          "bounds": {
+            "x": 224,
+            "y": 184,
+            "w": 800,
+            "h": 240
+          },
+          "fields": {
+            "axis": "customer[Income Band]",
+            "values": [
+              "measure:M-026",
+              "measure:M-050"
+            ]
+          },
+          "m_ids": [
+            "M-026",
+            "M-050"
+          ],
+          "bq_ids": [
+            "BQ-009"
+          ],
+          "sort": "Income Band ascending",
+          "format": "0.0%",
+          "style_tokens": "income_band",
+          "data_labels": "On when legible",
+          "interactions": {
+            "cross_filter": "filter",
+            "drill_path": [],
+            "drill_through_to": null
+          },
+          "conditional_format": "None",
+          "alt_text": "Grouped columns comparing average PTI and resolved-loan bad rate across the five annual-income bands.",
+          "status": "Ready",
+          "gate_note": "",
+          "why": "Five approved ordered income bands support direct comparison of the two percentage measures.",
+          "tooltip_fields": [
+            "customer[Income Band]",
+            "measure:M-026",
+            "measure:M-050"
+          ]
+        },
+        {
+          "id": "CMP-PG-04-02",
+          "type": "scatterChart",
+          "level": 2,
+          "title": "Loan amount vs stored pricing by grade",
+          "subtitle": "Average loan amount | USD vs average interest rate | stored units",
+          "bounds": {
+            "x": 1048,
+            "y": 184,
+            "w": 816,
+            "h": 240
+          },
+          "fields": {
+            "axis": "loan[grade]",
+            "values": [
+              "measure:M-015",
+              "measure:M-016"
+            ]
+          },
+          "m_ids": [
+            "M-015",
+            "M-016"
+          ],
+          "bq_ids": [
+            "BQ-007",
+            "BQ-011"
+          ],
+          "sort": "Grade ascending",
+          "format": "X: $#,##0; Y: 0.0000 stored units",
+          "style_tokens": "pricing_scatter",
+          "data_labels": "On when legible",
+          "interactions": {
+            "cross_filter": "filter",
+            "drill_path": [],
+            "drill_through_to": null
+          },
+          "conditional_format": "None",
+          "alt_text": "Scatter comparing average loan amount and average stored interest-rate value for each grade.",
+          "status": "Assumption",
+          "gate_note": "Interest-rate storage convention remains unconfirmed; retain stored numeric units.",
+          "why": "Two numeric measures are compared by grade; no dual axis is needed.",
+          "tooltip_fields": [
+            "loan[grade]",
+            "measure:M-015",
+            "measure:M-016"
+          ]
+        },
+        {
+          "id": "CMP-PG-04-03",
+          "type": "tableEx",
+          "level": 2,
+          "title": "Loan-size quartile profile",
+          "subtitle": "Funded amount, pricing, bad rate and observed loan-size range",
+          "bounds": {
+            "x": 224,
+            "y": 440,
+            "w": 800,
+            "h": 240
+          },
+          "fields": {
+            "rows": [
+              "loan[Loan Amount Quartile]"
+            ],
+            "values": [
+              "measure:M-052",
+              "measure:M-030",
+              "measure:M-053",
+              "measure:M-054",
+              "measure:M-055"
+            ]
+          },
+          "m_ids": [
+            "M-052",
+            "M-030",
+            "M-053",
+            "M-054",
+            "M-055"
+          ],
+          "bq_ids": [
+            "BQ-011"
+          ],
+          "sort": "Quartile ascending",
+          "format": "USD, stored units, %",
+          "style_tokens": "quartile_table",
+          "data_labels": "On when legible",
+          "interactions": {
+            "cross_filter": "filter",
+            "drill_path": [],
+            "drill_through_to": null
+          },
+          "conditional_format": "None",
+          "alt_text": "Table of four loan amount quartiles with funded amount, average stored interest rate, bad-loan rate, minimum and maximum loan amount.",
+          "status": "Assumption",
+          "gate_note": "Quartile helper column in 09 reproduces SQL NTILE ordering by loan_amount then loan_id; verify the calculated column after refresh.",
+          "why": "BQ-011 asks for exact quartile comparisons; a table preserves each approved metric without forcing unlike units into one chart.",
+          "tooltip_fields": [
+            "loan[Loan Amount Quartile]",
+            "measure:M-052",
+            "measure:M-030",
+            "measure:M-053",
+            "measure:M-054",
+            "measure:M-055"
+          ]
+        },
+        {
+          "id": "CMP-PG-04-04",
+          "type": "tableEx",
+          "level": 2,
+          "title": "Loan-term economics",
+          "subtitle": "Scheduled interest estimate and resolved-loan outcomes by term",
+          "bounds": {
+            "x": 1048,
+            "y": 440,
+            "w": 816,
+            "h": 240
+          },
+          "fields": {
+            "rows": [
+              "loan[term_months]"
+            ],
+            "values": [
+              "measure:M-031",
+              "measure:M-056",
+              "measure:M-057"
+            ]
+          },
+          "m_ids": [
+            "M-031",
+            "M-056",
+            "M-057"
+          ],
+          "bq_ids": [
+            "BQ-012"
+          ],
+          "sort": "Term months ascending",
+          "format": "USD and %",
+          "style_tokens": "term_table",
+          "data_labels": "On when legible",
+          "interactions": {
+            "cross_filter": "filter",
+            "drill_path": [],
+            "drill_through_to": null
+          },
+          "conditional_format": "None",
+          "alt_text": "Table comparing average scheduled interest, repayment rate and bad-loan rate by loan term.",
+          "status": "Assumption",
+          "gate_note": "05 expects 36 and 60 months but raw term values are unvalidated; keep other observed terms visible.",
+          "why": "A compact table is more honest than combining currency and rates on one axis.",
+          "tooltip_fields": [
+            "loan[term_months]",
+            "measure:M-031",
+            "measure:M-056",
+            "measure:M-057"
+          ]
+        },
+        {
+          "id": "CMP-PG-04-05",
+          "type": "matrix",
+          "level": 2,
+          "title": "Borrower segment outcomes",
+          "subtitle": "Home ownership × verification status",
+          "bounds": {
+            "x": 224,
+            "y": 696,
+            "w": 800,
+            "h": 288
+          },
+          "fields": {
+            "rows": [
+              "customer[home_ownership]"
+            ],
+            "columns": [
+              "customer[verification_status]"
+            ],
+            "values": [
+              "measure:M-039",
+              "measure:M-040",
+              "measure:M-023",
+              "measure:M-041"
+            ]
+          },
+          "m_ids": [
+            "M-039",
+            "M-040",
+            "M-023",
+            "M-041"
+          ],
+          "bq_ids": [
+            "BQ-006"
+          ],
+          "sort": "Loan count descending",
+          "format": "Count, USD, %",
+          "style_tokens": "segment_matrix",
+          "data_labels": "On when legible",
+          "interactions": {
+            "cross_filter": "filter",
+            "drill_path": [],
+            "drill_through_to": null
+          },
+          "conditional_format": "None",
+          "alt_text": "Matrix of home ownership rows and verification status columns with loan count, average loan amount, repayment and bad-loan rates.",
+          "status": "Ready",
+          "gate_note": "",
+          "why": "Two dimensions and exact segment metrics are best shown in a matrix.",
+          "tooltip_fields": [
+            "customer[home_ownership]",
+            "customer[verification_status]"
+          ]
+        },
+        {
+          "id": "CMP-PG-04-06",
+          "type": "matrix",
+          "level": 2,
+          "title": "Stored interest rate by purpose × region",
+          "subtitle": "Average interest rate | stored numeric units",
+          "bounds": {
+            "x": 1048,
+            "y": 696,
+            "w": 816,
+            "h": 288
+          },
+          "fields": {
+            "rows": [
+              "loan[purpose]"
+            ],
+            "columns": [
+              "loan[region]"
+            ],
+            "values": [
+              "measure:M-037"
+            ]
+          },
+          "m_ids": [
+            "M-037"
+          ],
+          "bq_ids": [
+            "BQ-007"
+          ],
+          "sort": "Purpose ascending; region ascending",
+          "format": "0.0000 stored units",
+          "style_tokens": "purpose_region_matrix",
+          "data_labels": "On when legible",
+          "interactions": {
+            "cross_filter": "filter",
+            "drill_path": [],
+            "drill_through_to": null
+          },
+          "conditional_format": "None",
+          "alt_text": "Matrix of purpose rows and region columns showing average stored interest-rate value.",
+          "status": "Assumption",
+          "gate_note": "Interest-rate unit unresolved (OD-04); display neutral stored units only.",
+          "why": "Two categorical dimensions with exact values suit a matrix; no unsupported region relationship is added.",
+          "tooltip_fields": [
+            "loan[purpose]",
+            "loan[region]",
+            "measure:M-037"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PG-05",
+      "title": "Collections & Vintage",
+      "decision_question": "Where is current delinquent funded exposure concentrated, and how do origination cohorts compare?",
+      "layout": "Collections overview + matrix + loan-level watchlist",
+      "reading_order": [
+        "CMP-PG-05-01",
+        "CMP-PG-05-02",
+        "CMP-PG-05-03",
+        "CMP-PG-05-04"
+      ],
+      "header": {
+        "title": "Collections & Vintage",
+        "decision_question": "Where is current delinquent funded exposure concentrated, and how do origination cohorts compare?",
+        "region": "fixed header"
+      },
+      "footer": {
+        "data_as_of": "Not supplied in source files",
+        "caveat": "Definitions, unit and cohort maturity caveats apply; see Warnings."
+      },
+      "page_filters": [
+        "FLT-01",
+        "FLT-02",
+        "FLT-03"
+      ],
+      "visuals": [
+        {
+          "id": "CMP-PG-05-01",
+          "type": "barChart",
+          "level": 2,
+          "title": "Funded exposure by delinquency status",
+          "subtitle": "USD | current delinquent statuses only | split by state",
+          "bounds": {
+            "x": 224,
+            "y": 184,
+            "w": 800,
+            "h": 360
+          },
+          "fields": {
+            "axis": "loan[loan_status]",
+            "legend": "loan[state]",
+            "values": [
+              "measure:M-028"
+            ]
+          },
+          "m_ids": [
+            "M-028"
+          ],
+          "bq_ids": [
+            "BQ-010"
+          ],
+          "sort": "Severity: Late 31–120, Late 16–30, In Grace Period",
+          "format": "$#,##0",
+          "style_tokens": "delinquency_exposure",
+          "data_labels": "On when legible",
+          "interactions": {
+            "cross_filter": "filter",
+            "drill_path": [],
+            "drill_through_to": null
+          },
+          "conditional_format": "None",
+          "alt_text": "Stacked horizontal bars showing delinquent funded exposure by status and state.",
+          "status": "Ready",
+          "gate_note": "",
+          "why": "Stacked bars show additive funded exposure composition; this is not arrears or expected loss.",
+          "tooltip_fields": [
+            "loan[loan_status]",
+            "loan[state]",
+            "measure:M-028"
+          ]
+        },
+        {
+          "id": "CMP-PG-05-02",
+          "type": "lineChart",
+          "level": 2,
+          "title": "Vintage bad-loan rate by grade",
+          "subtitle": "Resolved-loan bad rate | issue year × grade",
+          "bounds": {
+            "x": 1048,
+            "y": 184,
+            "w": 816,
+            "h": 360
+          },
+          "fields": {
+            "axis": "loan[issue_year]",
+            "legend": "loan[grade]",
+            "values": [
+              "measure:M-032"
+            ]
+          },
+          "m_ids": [
+            "M-032"
+          ],
+          "bq_ids": [
+            "BQ-013"
+          ],
+          "sort": "Issue year ascending",
+          "format": "0.0%",
+          "style_tokens": "vintage_lines",
+          "data_labels": "Last point only",
+          "interactions": {
+            "cross_filter": "filter",
+            "drill_path": [],
+            "drill_through_to": null
+          },
+          "conditional_format": "None",
+          "alt_text": "Multi-series line chart showing resolved-loan bad rate by issue year, one line per grade.",
+          "status": "Assumption",
+          "gate_note": "Cohorts have different seasoning; this is an outcome snapshot, not fully matured vintage performance.",
+          "why": "Ordered year with grade series supports cohort trend comparison.",
+          "tooltip_fields": [
+            "loan[issue_year]",
+            "loan[grade]",
+            "measure:M-032"
+          ]
+        },
+        {
+          "id": "CMP-PG-05-03",
+          "type": "matrix",
+          "level": 2,
+          "title": "State × delinquency status exposure",
+          "subtitle": "Funded exposure USD and delinquent loan count",
+          "bounds": {
+            "x": 224,
+            "y": 568,
+            "w": 800,
+            "h": 416
+          },
+          "fields": {
+            "rows": [
+              "loan[state]"
+            ],
+            "columns": [
+              "loan[loan_status]"
+            ],
+            "values": [
+              "measure:M-028",
+              "measure:M-027"
+            ]
+          },
+          "m_ids": [
+            "M-028",
+            "M-027"
+          ],
+          "bq_ids": [
+            "BQ-010"
+          ],
+          "sort": "Funded exposure descending",
+          "format": "USD and count",
+          "style_tokens": "matrix_exposure",
+          "data_labels": "On when legible",
+          "interactions": {
+            "cross_filter": "filter",
+            "drill_path": [],
+            "drill_through_to": null
+          },
+          "conditional_format": "None",
+          "alt_text": "Matrix of states by loan status showing delinquent funded exposure and delinquent loan count.",
+          "status": "Ready",
+          "gate_note": "",
+          "why": "Two dimensions and exact values are best shown in a matrix.",
+          "tooltip_fields": [
+            "loan[state]",
+            "loan[loan_status]",
+            "measure:M-028",
+            "measure:M-027"
+          ]
+        },
+        {
+          "id": "CMP-PG-05-04",
+          "type": "tableEx",
+          "level": 3,
+          "title": "Delinquent loan watchlist",
+          "subtitle": "Loan-level details | sort by priority rank ascending",
+          "bounds": {
+            "x": 1048,
+            "y": 568,
+            "w": 816,
+            "h": 416
+          },
+          "fields": {
+            "rows": [
+              "loan[loan_id]",
+              "customer[customer_id]",
+              "loan[state]",
+              "loan[grade]",
+              "loan[loan_amount]",
+              "loan[installment]",
+              "loan[loan_status]"
+            ],
+            "values": [
+              "measure:M-029",
+              "measure:M-051",
+              "measure:M-028"
+            ]
+          },
+          "m_ids": [
+            "M-029",
+            "M-051",
+            "M-028"
+          ],
+          "bq_ids": [
+            "BQ-010"
+          ],
+          "sort": "Delinquent Priority Rank ascending",
+          "format": "USD, %, rank",
+          "style_tokens": "watchlist_table",
+          "data_labels": "On when legible",
+          "interactions": {
+            "cross_filter": "filter",
+            "drill_path": [],
+            "drill_through_to": null
+          },
+          "conditional_format": "None",
+          "alt_text": "Detailed table of delinquent loans with borrower, state, grade, loan amount, installment, status, priority rank, PTI and funded exposure.",
+          "status": "Ready",
+          "gate_note": "",
+          "why": "BQ-010 requires loan-level identifiers and exact values; a table is the honest choice.",
+          "tooltip_fields": [
+            "loan[loan_id]",
+            "customer[customer_id]",
+            "loan[state]",
+            "loan[grade]",
+            "loan[loan_amount]",
+            "loan[installment]",
+            "loan[loan_status]",
+            "measure:M-029",
+            "measure:M-051",
+            "measure:M-028"
+          ]
+        }
+      ]
+    }
+  ],
+  "interactions": {
+    "cross_visual": "Categorical selections cross-filter related visuals by default. Use highlight for status composition and scatter comparisons. KPI cards do not cross-filter. Synchronize all slicers across all five pages.",
+    "drill_paths": [
+      {
+        "from": "loan[region]",
+        "to": [
+          "loan[state]"
+        ],
+        "pages": [
+          "PG-01",
+          "PG-02"
+        ],
+        "note": "Geographic drill path only; no relationship on region is created."
+      },
+      {
+        "from": "loan[issue_year]",
+        "to": [
+          "loan[grade]"
+        ],
+        "pages": [
+          "PG-03",
+          "PG-05"
+        ],
+        "note": "Origination cohort to grade; both are loan attributes."
+      },
+      {
+        "from": "loan[grade]",
+        "to": [
+          "loan[loan_status]"
+        ],
+        "pages": [
+          "PG-02"
+        ],
+        "note": "Credit grade to current status."
+      },
+      {
+        "from": "customer[Income Band]",
+        "to": [
+          "loan[loan_status]"
+        ],
+        "pages": [
+          "PG-04"
+        ],
+        "note": "Income band filters loan outcomes through the declared 1:1 relationship."
+      }
+    ],
+    "drill_through": [
+      {
+        "target_page": "PG-05",
+        "name": "Loan-level collections detail",
+        "pass_fields": [
+          "loan[state]",
+          "loan[loan_status]",
+          "loan[grade]"
+        ],
+        "from_visuals": [
+          "CMP-PG05-01",
+          "CMP-PG05-03"
+        ],
+        "note": "Watchlist includes current delinquent statuses only."
+      },
+      {
+        "target_page": "PG-04",
+        "name": "Borrower affordability detail",
+        "pass_fields": [
+          "customer[Income Band]"
+        ],
+        "from_visuals": [
+          "CMP-PG04-01"
+        ],
+        "note": "Approved income bands; PTI is blank for zero/missing income."
+      }
+    ],
+    "tooltip_pages": [],
+    "tooltips": "Use visual tooltip_fields as listed; report-page tooltips are optional and not required for first build.",
+    "bookmarks": [
+      {
+        "name": "BM-Reset-Filters",
+        "purpose": "Reset synchronized slicers to All years, All regions and All grades."
+      },
+      {
+        "name": "BM-Portfolio-Default",
+        "purpose": "Return to PG-01 with default filter state."
+      }
+    ],
+    "buttons": [
+      {
+        "name": "Reset filters",
+        "action": "Apply BM-Reset-Filters",
+        "location": "fixed filter region"
+      },
+      {
+        "name": "Page navigation",
+        "action": "Navigate to selected page",
+        "location": "fixed left navigation"
+      }
+    ]
+  },
+  "accessibility": {
+    "contrast": "Measured contrast on white: primary text #152536 = 15.56:1; secondary text #526579 = 6.01:1; primary #173B5E = 11.52:1; good #26766F = 5.38:1; warning #85530C = 6.48:1; bad #A83F3A = 6.11:1. All exceed 4.5:1 when used as text on white. Teal/amber accents are decorative/data marks only, not small text. Verify final Power BI rendering.",
+    "color_use": "Never encode risk/status by colour alone; retain labels, legends, symbols and direct labels. Palette is designed for common colour-vision deficiencies.",
+    "alt_text": "Every visual has authored alt text describing its analytical purpose and fields.",
+    "tab_order": "Navigation and slicers first, then page visuals top-to-bottom and left-to-right following each page reading_order.",
+    "font": "Segoe UI primary; body 14 px minimum. Footnotes 11 px only for nonessential caveats.",
+    "empty_state": "Show 'No data for the selected filters'; retain title and units; do not substitute zero for missing values."
+  },
+  "warnings": [
+    {
+      "id": "WRN-001",
+      "severity": "High",
+      "status": "Assumption",
+      "scope": "Global date filter and annual trends",
+      "message": "Optional 02_eda_profile.xlsx was not supplied; exact date range and distinct Year counts are unavailable.",
+      "action": "Default Date[Year] to All years. Verify year coverage; use line/area/combo only for 6+ periods and clustered columns for 2–5."
+    },
+    {
+      "id": "WRN-002",
+      "severity": "High",
+      "status": "Assumption",
+      "scope": "Customer-linked measures and slicers",
+      "message": "09 documents customer[customer_id] to loan[customer_id] as 1:1 because loan.customer_id is UNIQUE; 05 OD-03 asks for confirmation of one loan per customer.",
+      "action": "Validate uniqueness and cardinality after loading before publishing."
+    },
+    {
+      "id": "WRN-003",
+      "severity": "Medium",
+      "status": "Assumption",
+      "scope": "Interest-rate visuals and measures",
+      "message": "05 OD-04 leaves interest_rate storage convention unresolved.",
+      "action": "Use neutral 0.0000 formatting and label stored units; do not apply percentage formatting or rescale."
+    },
+    {
+      "id": "WRN-004",
+      "severity": "Medium",
+      "status": "Assumption",
+      "scope": "PG-03 time intelligence",
+      "message": "M-018 uses SAMEPERIODLASTYEAR, while SQ-005 uses LAG over the previous available issue_year; results may differ if years are missing.",
+      "action": "Validate contiguous year coverage; if gaps exist, use previous-available-year logic matching SQL LAG."
+    },
+    {
+      "id": "WRN-005",
+      "severity": "Medium",
+      "status": "Assumption",
+      "scope": "PG-03 purpose growth",
+      "message": "M-022 requires both 2015 and 2019 records and a positive 2015 funded base; OD-06 coverage is unconfirmed.",
+      "action": "Validate endpoint availability; preserve blanks and do not rank missing growth as zero."
+    },
+    {
+      "id": "WRN-006",
+      "severity": "Medium",
+      "status": "Assumption",
+      "scope": "PG-04 term economics",
+      "message": "05 describes 36 and 60 months as expected term values but says raw values have not been validated.",
+      "action": "Keep other observed term values visible and investigate; do not silently recode."
+    },
+    {
+      "id": "WRN-007",
+      "severity": "Medium",
+      "status": "Assumption",
+      "scope": "PG-05 vintage chart",
+      "message": "KPI-013 is an outcome snapshot; cohorts may have different seasoning.",
+      "action": "Do not label as fully matured vintage or roll-rate analysis."
+    },
+    {
+      "id": "WRN-008",
+      "severity": "Medium",
+      "status": "Assumption",
+      "scope": "PG-05 collections watchlist",
+      "message": "M-029 uses dense rank; ties can return more than 10 loans per state, matching the SQL caveat.",
+      "action": "Do not label as exactly 10 rows per state; show rank and sort ascending."
+    },
+    {
+      "id": "WRN-009",
+      "severity": "Low",
+      "status": "Assumption",
+      "scope": "PG-01 regional chart",
+      "message": "Region distinct count and label lengths unavailable without 02_eda_profile.xlsx.",
+      "action": "Use clusteredBarChart for 7+ or long labels; switch to clusteredColumnChart for up to six short labels."
+    },
+    {
+      "id": "WRN-010",
+      "severity": "Low",
+      "status": "Ready",
+      "scope": "All pages",
+      "message": "Data-as-of date is not supplied in 05, 09 or 10.",
+      "action": "Display 'Data as of: not supplied' until refresh metadata is available."
+    },
+    {
+      "id": "WRN-011",
+      "severity": "Medium",
+      "status": "Assumption",
+      "scope": "PG-02 state risk profile",
+      "message": "BQ-004 eligibility is at least 500 loans per state. M-036 ranks eligible states by descending bad-loan rate; the visual needs a nonblank rank filter to exclude states below the threshold. The chart shows all eligible states so both low and high tails can be inspected.",
+      "action": "Apply visual-level filter M-036 is not blank; sort by M-034 ascending or descending. Read the first and last five eligible states. Do not claim a separate lowest-five rank measure exists."
+    },
+    {
+      "id": "WRN-012",
+      "severity": "Low",
+      "status": "Assumption",
+      "scope": "PG-04 loan-size quartile table",
+      "message": "The quartile grouping depends on the calculated column loan[Loan Amount Quartile] supplied in 09. It must be created and refreshed successfully before the quartile table is wired.",
+      "action": "Create the calculated column exactly as specified in 09 Issues; validate four buckets and row ordering by loan_amount then loan_id."
+    }
+  ]
+}

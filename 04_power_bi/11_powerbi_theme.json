@@ -1,0 +1,130 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/powerbi-desktop-samples/main/Report%20Theme%20JSON%20Schema/reportThemeSchema-2.160.json",
+  "name": "Goldman Sachs Consumer Finance | Credit Portfolio Control Room",
+  "dataColors": [
+    "#173B5E",
+    "#00A6A6",
+    "#E39B3B",
+    "#7B6BA8",
+    "#4F8A72",
+    "#C46B5C",
+    "#6B8EBC",
+    "#9A7B58"
+  ],
+  "good": "#26766F",
+  "neutral": "#85530C",
+  "bad": "#A83F3A",
+  "background": "#F3F6FA",
+  "foreground": "#152536",
+  "tableAccent": "#00A6A6",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Segoe UI",
+      "fontSize": 32,
+      "color": "#152536"
+    },
+    "title": {
+      "fontFace": "Segoe UI",
+      "fontSize": 17,
+      "color": "#152536"
+    },
+    "header": {
+      "fontFace": "Segoe UI",
+      "fontSize": 14,
+      "color": "#152536"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 13,
+      "color": "#526579"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "show": true,
+            "fontFamily": "Segoe UI",
+            "fontSize": 17,
+            "fontColor": {
+              "solid": {
+                "color": "#152536"
+              }
+            }
+          }
+        ],
+        "labels": [
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 13,
+            "color": {
+              "solid": {
+                "color": "#152536"
+              }
+            }
+          }
+        ],
+        "categoryAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#526579"
+              }
+            }
+          }
+        ],
+        "valueAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#526579"
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": "#E3E9EF"
+              }
+            }
+          }
+        ],
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "pageSize": [
+          {
+            "pageSizeTypes": "Custom",
+            "pageSizeWidth": 1920,
+            "pageSizeHeight": 1080
+          }
+        ],
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F3F6FA"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}
