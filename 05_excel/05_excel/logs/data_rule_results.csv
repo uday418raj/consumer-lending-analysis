@@ -1,0 +1,104 @@
+﻿dataset,rule_id,rule_name,category,column,status,priority,checked_count,failed_count,failed_pct,details
+customer,null_nan_values,NULL / NaN Values,Missing Data,emp_title,Warning,High,270299,23658,8.75,
+customer,placeholder_values,Placeholder Values,Missing Data,emp_title,Warning,Medium,270299,4,0.0,
+customer,leading_trailing_whitespace,Leading / Trailing Whitespace,Categorical Validation,emp_title,Warning,Medium,270299,26795,9.91,
+customer,possible_case_variations,Possible Case Variations,Categorical Validation,emp_title,Warning,Medium,270299,17138,6.34,
+customer,placeholder_values,Placeholder Values,Missing Data,emp_length,Warning,Medium,270299,18745,6.93,
+customer,placeholder_values,Placeholder Values,Missing Data,home_ownership,Warning,Medium,270299,2,0.0,
+customer,potential_iqr_outliers,Potential IQR Outliers,Statistical Profiling,annual_inc,Warning,Medium,270299,13521,5.0,
+customer,highly_skewed_distribution,Highly Skewed Distribution,Statistical Profiling,annual_inc,Warning,Medium,270299,1,0.0,Skewness=47.19.
+customer,null_nan_values,NULL / NaN Values,Missing Data,annual_inc_joint,Warning,High,270299,251505,93.05,
+customer,potential_iqr_outliers,Potential IQR Outliers,Statistical Profiling,annual_inc_joint,Warning,Medium,270299,874,0.32,
+customer,highly_skewed_distribution,Highly Skewed Distribution,Statistical Profiling,annual_inc_joint,Warning,Medium,270299,1,0.0,Skewness=32.85.
+customer,potential_iqr_outliers,Potential IQR Outliers,Statistical Profiling,avg_cur_bal,Warning,Medium,270299,14584,5.4,
+customer,highly_skewed_distribution,Highly Skewed Distribution,Statistical Profiling,avg_cur_bal,Warning,Medium,270299,1,0.0,Skewness=4.06.
+customer,potential_iqr_outliers,Potential IQR Outliers,Statistical Profiling,Tot_cur_bal,Warning,Medium,270299,9573,3.54,
+customer,highly_skewed_distribution,Highly Skewed Distribution,Statistical Profiling,Tot_cur_bal,Warning,Medium,270299,1,0.0,Skewness=3.54.
+customer,structural_validation,Structural Validation,Structural Validation,,Passed,Low,270299,0,0.0,No issue detected by the enabled checks in this validation category.
+customer,duplicate_detection,Duplicate Detection,Duplicate Detection,,Passed,Low,270299,0,0.0,No issue detected by the enabled checks in this validation category.
+customer,data_type_validation,Data Type Validation,Data Type Validation,,Passed,Low,270299,0,0.0,No issue detected by the enabled checks in this validation category.
+customer,pk_fk_validation,PK/FK Validation,PK/FK Validation,,Passed,Critical,270299,0,0.0,No issue detected by the enabled checks in this validation category.
+customer,numerical_validation,Numerical Validation,Numerical Validation,,Passed,Low,270299,0,0.0,No issue detected by the enabled checks in this validation category.
+customer,business_rule_validation,Business Rule Validation,Business Rule Validation,,Passed,Low,270299,0,0.0,No issue detected by the enabled checks in this validation category.
+customer,date_validation,Date Validation,Date Validation,,Skipped,Low,0,0,0.0,Skipped intentionally. Date columns are identified for profiling only; date parsing and validation are deferred to Power Query.
+customer,exact_duplicates_removed,exact_duplicates_removed,Cleaning Validation,,Passed,Low,,0,,Only complete row duplicates were removed.
+customer,unique_clean_headers,unique_clean_headers,Cleaning Validation,,Passed,Low,,0,,Each cleaned header must be unique.
+customer,post_cleaning_duplicate_validation,post_cleaning_duplicate_validation,Cleaning Validation,,Passed,Low,,0,,Checks whether text normalization created identical rows. No additional rows are removed.
+loan,potential_iqr_outliers,Potential IQR Outliers,Statistical Profiling,loan_amount,Warning,Medium,270299,6208,2.3,
+loan,potential_iqr_outliers,Potential IQR Outliers,Statistical Profiling,funded_amount,Warning,Medium,270299,6208,2.3,
+loan,low_information_near_constant_column,Low Information / Near-Constant Column,Analytical Profiling,term,Warning,Low,270299,270299,100.0,
+loan,leading_trailing_whitespace,Leading / Trailing Whitespace,Categorical Validation,term,Warning,Medium,270299,270299,100.0,
+loan,potential_iqr_outliers,Potential IQR Outliers,Statistical Profiling,int_rate,Warning,Medium,270299,4260,1.58,
+loan,potential_iqr_outliers,Potential IQR Outliers,Statistical Profiling,installment,Warning,Medium,270299,7943,2.94,
+loan,possible_case_variations,Possible Case Variations,Categorical Validation,type,Warning,Medium,270299,1,0.0,
+loan,null_nan_values,NULL / NaN Values,Missing Data,description,Warning,High,270299,2343,0.87,
+loan,placeholder_values,Placeholder Values,Missing Data,description,Warning,Medium,270299,1,0.0,
+loan,leading_trailing_whitespace,Leading / Trailing Whitespace,Categorical Validation,description,Warning,Medium,270299,570,0.21,
+loan,possible_case_variations,Possible Case Variations,Categorical Validation,description,Warning,Medium,270299,1038,0.38,
+loan,constant_zero_variance_column,Constant / Zero-Variance Column,Analytical Profiling,notes,Warning,Medium,270299,270299,100.0,
+loan,structural_validation,Structural Validation,Structural Validation,,Passed,Low,270299,0,0.0,No issue detected by the enabled checks in this validation category.
+loan,duplicate_detection,Duplicate Detection,Duplicate Detection,,Passed,Low,270299,0,0.0,No issue detected by the enabled checks in this validation category.
+loan,data_type_validation,Data Type Validation,Data Type Validation,,Passed,Low,270299,0,0.0,No issue detected by the enabled checks in this validation category.
+loan,pk_fk_validation,PK/FK Validation,PK/FK Validation,,Passed,Critical,270299,0,0.0,No issue detected by the enabled checks in this validation category.
+loan,numerical_validation,Numerical Validation,Numerical Validation,,Passed,Low,270299,0,0.0,No issue detected by the enabled checks in this validation category.
+loan,business_rule_validation,Business Rule Validation,Business Rule Validation,,Passed,Low,270299,0,0.0,No issue detected by the enabled checks in this validation category.
+loan,date_validation,Date Validation,Date Validation,,Skipped,Low,0,0,0.0,Skipped intentionally. Date columns are identified for profiling only; date parsing and validation are deferred to Power Query.
+loan,exact_duplicates_removed,exact_duplicates_removed,Cleaning Validation,,Passed,Low,,0,,Only complete row duplicates were removed.
+loan,unique_clean_headers,unique_clean_headers,Cleaning Validation,,Passed,Low,,0,,Each cleaned header must be unique.
+loan,post_cleaning_duplicate_validation,post_cleaning_duplicate_validation,Cleaning Validation,,Passed,Low,,0,,Checks whether text normalization created identical rows. No additional rows are removed.
+loan_count_by_year,high_cardinality,High Cardinality,Analytical Profiling,issue_year,Warning,Medium,8,8,100.0,100.0% distinct values among non-missing records.
+loan_count_by_year,high_cardinality,High Cardinality,Analytical Profiling,loan_count,Warning,Medium,8,8,100.0,100.0% distinct values among non-missing records.
+loan_count_by_year,structural_validation,Structural Validation,Structural Validation,,Passed,Low,8,0,0.0,No issue detected by the enabled checks in this validation category.
+loan_count_by_year,duplicate_detection,Duplicate Detection,Duplicate Detection,,Passed,Low,8,0,0.0,No issue detected by the enabled checks in this validation category.
+loan_count_by_year,missing_data,Missing Data,Missing Data,,Passed,Low,8,0,0.0,No issue detected by the enabled checks in this validation category.
+loan_count_by_year,categorical_validation,Categorical Validation,Categorical Validation,,Skipped,Low,0,0,0.0,Skipped because this dataset has no applicable columns or candidate fields.
+loan_count_by_year,data_type_validation,Data Type Validation,Data Type Validation,,Skipped,Low,0,0,0.0,Skipped because this dataset has no applicable columns or candidate fields.
+loan_count_by_year,pk_fk_validation,PK/FK Validation,PK/FK Validation,,Skipped,Critical,0,0,0.0,Skipped because this dataset has no applicable columns or candidate fields.
+loan_count_by_year,numerical_validation,Numerical Validation,Numerical Validation,,Passed,Low,8,0,0.0,No issue detected by the enabled checks in this validation category.
+loan_count_by_year,business_rule_validation,Business Rule Validation,Business Rule Validation,,Passed,Low,8,0,0.0,No issue detected by the enabled checks in this validation category.
+loan_count_by_year,statistical_profiling,Statistical Profiling,Statistical Profiling,,Passed,Low,8,0,0.0,No issue detected by the enabled checks in this validation category.
+loan_count_by_year,date_validation,Date Validation,Date Validation,,Skipped,Low,0,0,0.0,Skipped intentionally. Date columns are identified for profiling only; date parsing and validation are deferred to Power Query.
+loan_count_by_year,exact_duplicates_removed,exact_duplicates_removed,Cleaning Validation,,Passed,Low,,0,,Only complete row duplicates were removed.
+loan_count_by_year,unique_clean_headers,unique_clean_headers,Cleaning Validation,,Passed,Low,,0,,Each cleaned header must be unique.
+loan_count_by_year,post_cleaning_duplicate_validation,post_cleaning_duplicate_validation,Cleaning Validation,,Passed,Low,,0,,Checks whether text normalization created identical rows. No additional rows are removed.
+loan_purposes,high_cardinality,High Cardinality,Analytical Profiling,purpose,Warning,Medium,13,13,100.0,100.0% distinct values among non-missing records.
+loan_purposes,structural_validation,Structural Validation,Structural Validation,,Passed,Low,13,0,0.0,No issue detected by the enabled checks in this validation category.
+loan_purposes,duplicate_detection,Duplicate Detection,Duplicate Detection,,Passed,Low,13,0,0.0,No issue detected by the enabled checks in this validation category.
+loan_purposes,missing_data,Missing Data,Missing Data,,Passed,Low,13,0,0.0,No issue detected by the enabled checks in this validation category.
+loan_purposes,categorical_validation,Categorical Validation,Categorical Validation,,Passed,Low,13,0,0.0,No issue detected by the enabled checks in this validation category.
+loan_purposes,data_type_validation,Data Type Validation,Data Type Validation,,Passed,Low,13,0,0.0,No issue detected by the enabled checks in this validation category.
+loan_purposes,pk_fk_validation,PK/FK Validation,PK/FK Validation,,Skipped,Critical,0,0,0.0,Skipped because this dataset has no applicable columns or candidate fields.
+loan_purposes,numerical_validation,Numerical Validation,Numerical Validation,,Skipped,Low,0,0,0.0,Skipped because this dataset has no applicable columns or candidate fields.
+loan_purposes,business_rule_validation,Business Rule Validation,Business Rule Validation,,Skipped,Low,0,0,0.0,Skipped because this dataset has no applicable columns or candidate fields.
+loan_purposes,statistical_profiling,Statistical Profiling,Statistical Profiling,,Skipped,Low,0,0,0.0,Skipped because this dataset has no applicable columns or candidate fields.
+loan_purposes,date_validation,Date Validation,Date Validation,,Skipped,Low,0,0,0.0,Skipped intentionally. Date columns are identified for profiling only; date parsing and validation are deferred to Power Query.
+loan_purposes,exact_duplicates_removed,exact_duplicates_removed,Cleaning Validation,,Passed,Low,,0,,Only complete row duplicates were removed.
+loan_purposes,unique_clean_headers,unique_clean_headers,Cleaning Validation,,Passed,Low,,0,,Each cleaned header must be unique.
+loan_purposes,post_cleaning_duplicate_validation,post_cleaning_duplicate_validation,Cleaning Validation,,Passed,Low,,0,,Checks whether text normalization created identical rows. No additional rows are removed.
+loan_with_region,potential_iqr_outliers,Potential IQR Outliers,Statistical Profiling,loan_amount,Warning,Medium,270299,6208,2.3,
+loan_with_region,structural_validation,Structural Validation,Structural Validation,,Passed,Low,270299,0,0.0,No issue detected by the enabled checks in this validation category.
+loan_with_region,duplicate_detection,Duplicate Detection,Duplicate Detection,,Passed,Low,270299,0,0.0,No issue detected by the enabled checks in this validation category.
+loan_with_region,missing_data,Missing Data,Missing Data,,Passed,Low,270299,0,0.0,No issue detected by the enabled checks in this validation category.
+loan_with_region,categorical_validation,Categorical Validation,Categorical Validation,,Passed,Low,270299,0,0.0,No issue detected by the enabled checks in this validation category.
+loan_with_region,data_type_validation,Data Type Validation,Data Type Validation,,Passed,Low,270299,0,0.0,No issue detected by the enabled checks in this validation category.
+loan_with_region,pk_fk_validation,PK/FK Validation,PK/FK Validation,,Skipped,Critical,0,0,0.0,Skipped because this dataset has no applicable columns or candidate fields.
+loan_with_region,numerical_validation,Numerical Validation,Numerical Validation,,Passed,Low,270299,0,0.0,No issue detected by the enabled checks in this validation category.
+loan_with_region,business_rule_validation,Business Rule Validation,Business Rule Validation,,Passed,Low,270299,0,0.0,No issue detected by the enabled checks in this validation category.
+loan_with_region,date_validation,Date Validation,Date Validation,,Skipped,Low,0,0,0.0,Skipped intentionally. Date columns are identified for profiling only; date parsing and validation are deferred to Power Query.
+loan_with_region,exact_duplicates_removed,exact_duplicates_removed,Cleaning Validation,,Passed,Low,,0,,Only complete row duplicates were removed.
+loan_with_region,unique_clean_headers,unique_clean_headers,Cleaning Validation,,Passed,Low,,0,,Each cleaned header must be unique.
+loan_with_region,post_cleaning_duplicate_validation,post_cleaning_duplicate_validation,Cleaning Validation,,Passed,Low,,0,,Checks whether text normalization created identical rows. No additional rows are removed.
+state_region,high_cardinality,High Cardinality,Analytical Profiling,state,Warning,Medium,52,52,100.0,100.0% distinct values among non-missing records.
+state_region,structural_validation,Structural Validation,Structural Validation,,Passed,Low,52,0,0.0,No issue detected by the enabled checks in this validation category.
+state_region,duplicate_detection,Duplicate Detection,Duplicate Detection,,Passed,Low,52,0,0.0,No issue detected by the enabled checks in this validation category.
+state_region,missing_data,Missing Data,Missing Data,,Passed,Low,52,0,0.0,No issue detected by the enabled checks in this validation category.
+state_region,categorical_validation,Categorical Validation,Categorical Validation,,Passed,Low,52,0,0.0,No issue detected by the enabled checks in this validation category.
+state_region,data_type_validation,Data Type Validation,Data Type Validation,,Passed,Low,52,0,0.0,No issue detected by the enabled checks in this validation category.
+state_region,pk_fk_validation,PK/FK Validation,PK/FK Validation,,Skipped,Critical,0,0,0.0,Skipped because this dataset has no applicable columns or candidate fields.
+state_region,numerical_validation,Numerical Validation,Numerical Validation,,Skipped,Low,0,0,0.0,Skipped because this dataset has no applicable columns or candidate fields.
+state_region,business_rule_validation,Business Rule Validation,Business Rule Validation,,Skipped,Low,0,0,0.0,Skipped because this dataset has no applicable columns or candidate fields.
+state_region,statistical_profiling,Statistical Profiling,Statistical Profiling,,Skipped,Low,0,0,0.0,Skipped because this dataset has no applicable columns or candidate fields.
+state_region,date_validation,Date Validation,Date Validation,,Skipped,Low,0,0,0.0,Skipped intentionally. Date columns are identified for profiling only; date parsing and validation are deferred to Power Query.
+state_region,exact_duplicates_removed,exact_duplicates_removed,Cleaning Validation,,Passed,Low,,0,,Only complete row duplicates were removed.
+state_region,unique_clean_headers,unique_clean_headers,Cleaning Validation,,Passed,Low,,0,,Each cleaned header must be unique.
+state_region,post_cleaning_duplicate_validation,post_cleaning_duplicate_validation,Cleaning Validation,,Passed,Low,,0,,Checks whether text normalization created identical rows. No additional rows are removed.
