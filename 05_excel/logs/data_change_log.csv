@@ -1,0 +1,31 @@
+﻿timestamp,dataset,action,column,rows_before,rows_after,affected_count,status,details
+2026-12-05T23:31:34+05:30,customer,exact_duplicate_removal,,270299,270299,0,No Change,Removed rows only when all columns matched. First occurrence was retained.
+2026-12-05T23:31:35+05:30,customer,header_standardization,,270299,270299,1,Applied,Headers converted to lowercase snake_case. Cell values were not changed.
+2026-12-05T23:31:35+05:30,customer,trim_text_whitespace,,270299,270299,26795,Applied,Removed leading/trailing whitespace only. Letter case and actual text content were preserved.
+2026-12-05T23:31:38+05:30,customer,internal_whitespace_normalization,,270299,270299,635,Applied,Collapsed consecutive internal spaces and tabs into a single space. Letter case and line breaks preserved.
+2026-12-05T23:31:38+05:30,customer,empty_string_normalization,,270299,270299,0,No Change,Skipped conversion: source cell values were preserved. Empty and whitespace-only strings were not converted to pd.NA; existing nulls remain unchanged.
+2026-12-05T23:31:49+05:30,loan,exact_duplicate_removal,,270299,270299,0,No Change,Removed rows only when all columns matched. First occurrence was retained.
+2026-12-05T23:31:49+05:30,loan,header_standardization,,270299,270299,0,No Change,Headers converted to lowercase snake_case. Cell values were not changed.
+2026-12-05T23:31:49+05:30,loan,trim_text_whitespace,,270299,270299,270869,Applied,Removed leading/trailing whitespace only. Letter case and actual text content were preserved.
+2026-12-05T23:31:53+05:30,loan,internal_whitespace_normalization,,270299,270299,164,Applied,Collapsed consecutive internal spaces and tabs into a single space. Letter case and line breaks preserved.
+2026-12-05T23:31:53+05:30,loan,empty_string_normalization,,270299,270299,0,No Change,Skipped conversion: source cell values were preserved. Empty and whitespace-only strings were not converted to pd.NA; existing nulls remain unchanged.
+2026-12-05T23:31:57+05:30,loan_count_by_year,exact_duplicate_removal,,8,8,0,No Change,Removed rows only when all columns matched. First occurrence was retained.
+2026-12-05T23:31:57+05:30,loan_count_by_year,header_standardization,,8,8,0,No Change,Headers converted to lowercase snake_case. Cell values were not changed.
+2026-12-05T23:31:57+05:30,loan_count_by_year,trim_text_whitespace,,8,8,0,No Change,Removed leading/trailing whitespace only. Letter case and actual text content were preserved.
+2026-12-05T23:31:57+05:30,loan_count_by_year,internal_whitespace_normalization,,8,8,0,No Change,Collapsed consecutive internal spaces and tabs into a single space. Letter case and line breaks preserved.
+2026-12-05T23:31:57+05:30,loan_count_by_year,empty_string_normalization,,8,8,0,No Change,Skipped conversion: source cell values were preserved. Empty and whitespace-only strings were not converted to pd.NA; existing nulls remain unchanged.
+2026-12-05T23:31:57+05:30,loan_purposes,exact_duplicate_removal,,13,13,0,No Change,Removed rows only when all columns matched. First occurrence was retained.
+2026-12-05T23:31:57+05:30,loan_purposes,header_standardization,,13,13,0,No Change,Headers converted to lowercase snake_case. Cell values were not changed.
+2026-12-05T23:31:57+05:30,loan_purposes,trim_text_whitespace,,13,13,0,No Change,Removed leading/trailing whitespace only. Letter case and actual text content were preserved.
+2026-12-05T23:31:57+05:30,loan_purposes,internal_whitespace_normalization,,13,13,0,No Change,Collapsed consecutive internal spaces and tabs into a single space. Letter case and line breaks preserved.
+2026-12-05T23:31:57+05:30,loan_purposes,empty_string_normalization,,13,13,0,No Change,Skipped conversion: source cell values were preserved. Empty and whitespace-only strings were not converted to pd.NA; existing nulls remain unchanged.
+2026-12-05T23:31:58+05:30,loan_with_region,exact_duplicate_removal,,270299,270299,0,No Change,Removed rows only when all columns matched. First occurrence was retained.
+2026-12-05T23:31:58+05:30,loan_with_region,header_standardization,,270299,270299,0,No Change,Headers converted to lowercase snake_case. Cell values were not changed.
+2026-12-05T23:31:58+05:30,loan_with_region,trim_text_whitespace,,270299,270299,0,No Change,Removed leading/trailing whitespace only. Letter case and actual text content were preserved.
+2026-12-05T23:31:58+05:30,loan_with_region,internal_whitespace_normalization,,270299,270299,0,No Change,Collapsed consecutive internal spaces and tabs into a single space. Letter case and line breaks preserved.
+2026-12-05T23:31:58+05:30,loan_with_region,empty_string_normalization,,270299,270299,0,No Change,Skipped conversion: source cell values were preserved. Empty and whitespace-only strings were not converted to pd.NA; existing nulls remain unchanged.
+2026-12-05T23:31:59+05:30,state_region,exact_duplicate_removal,,52,52,0,No Change,Removed rows only when all columns matched. First occurrence was retained.
+2026-12-05T23:31:59+05:30,state_region,header_standardization,,52,52,0,No Change,Headers converted to lowercase snake_case. Cell values were not changed.
+2026-12-05T23:31:59+05:30,state_region,trim_text_whitespace,,52,52,0,No Change,Removed leading/trailing whitespace only. Letter case and actual text content were preserved.
+2026-12-05T23:31:59+05:30,state_region,internal_whitespace_normalization,,52,52,0,No Change,Collapsed consecutive internal spaces and tabs into a single space. Letter case and line breaks preserved.
+2026-12-05T23:31:59+05:30,state_region,empty_string_normalization,,52,52,0,No Change,Skipped conversion: source cell values were preserved. Empty and whitespace-only strings were not converted to pd.NA; existing nulls remain unchanged.

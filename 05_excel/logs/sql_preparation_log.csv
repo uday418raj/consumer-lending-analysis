@@ -1,0 +1,32 @@
+﻿dataset,column,action,details
+customer,customer_id,text_normalization,Prepared for VARCHAR(500)
+customer,emp_title,text_normalization,Prepared for VARCHAR(150)
+customer,emp_length,numeric_normalization,Prepared for TINYINT
+customer,home_ownership,text_normalization,Prepared for VARCHAR(50)
+customer,annual_income,numeric_normalization,"Prepared for DECIMAL(11,4)"
+customer,annual_income_joint,numeric_normalization,"Prepared for DECIMAL(16,9)"
+customer,verification_status,text_normalization,Prepared for VARCHAR(50)
+customer,zip_code,text_normalization,Prepared for VARCHAR(50)
+customer,address_state,text_normalization,Prepared for VARCHAR(50)
+customer,avg_current_balance,numeric_normalization,Prepared for MEDIUMINT
+customer,total_current_balance,numeric_normalization,Prepared for INT
+loan,loan_id,numeric_normalization,Prepared for MEDIUMINT
+loan,customer_id,text_normalization,Prepared for VARCHAR(500)
+loan,loan_status,text_normalization,Prepared for VARCHAR(100)
+loan,loan_amount,numeric_normalization,Prepared for MEDIUMINT
+loan,state,text_normalization,Prepared for VARCHAR(50)
+loan,region,text_normalization,Prepared for VARCHAR(50)
+loan,funded_amount,numeric_normalization,Prepared for MEDIUMINT
+loan,term_months,numeric_normalization,Prepared for TINYINT
+loan,interest_rate,numeric_normalization,"Prepared for DECIMAL(5,4)"
+loan,installment,numeric_normalization,"Prepared for DECIMAL(6,2)"
+loan,grade,text_normalization,Prepared for VARCHAR(50)
+loan,issue_date,datetime_normalization,Converted to DATE
+loan,issue_year,numeric_normalization,Prepared for SMALLINT
+loan,payment_plan,boolean_normalization,Converted boolean values to 1/0.
+loan,type,text_normalization,Prepared for VARCHAR(50)
+loan,purpose,text_normalization,Prepared for VARCHAR(100)
+loan,description,text_normalization,Prepared for VARCHAR(150)
+state_region,state,text_normalization,Prepared for VARCHAR(50)
+state_region,subregion,text_normalization,Prepared for VARCHAR(100)
+state_region,region,text_normalization,Prepared for VARCHAR(50)
