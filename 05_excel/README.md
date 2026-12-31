@@ -9,7 +9,7 @@ This folder contains Excel-based data profiling, exploratory data analysis, SQL 
 | Folder | Description |
 |---|---|
 | [reports/](./reports/) | Excel analysis workbooks and business reports |
-| [charts/](/eda_charts.pdf) | EDA charts and statistical visualizations |
+| [charts/](./eda_charts.pdf) | EDA charts and statistical visualizations |
 | [logs/](./logs/) | Data preparation, validation and SQL execution logs |
 
 ## 3. Excel Reports
